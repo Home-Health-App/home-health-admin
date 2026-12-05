@@ -263,14 +263,14 @@ export default function PatientDetailsView({ patientId }: PatientDetailsViewProp
           <IconChevronRight className="size-6 text-primary-color transition-colors" />
         </Link>
 
-        {/* AI Reports Link */}
+        {/* Weekly Reports Link */}
         <Link
           href={`/dashboard/patients/${patient.id}/ai-report`}
           className="flex items-center justify-between p-5 bg-primary-light border border-border-light rounded-[8px] transition-all shadow-2xs group cursor-pointer"
         >
           <div className="space-y-2">
             <h3 className="font-dm-san-medium font-semibold text-primary-color text-2xl">
-              AI Reports
+              Weekly Reports
             </h3>
             <p className="text-primary-color font-dm-san-regular text-sm">
               View all AI weekly health summaries
