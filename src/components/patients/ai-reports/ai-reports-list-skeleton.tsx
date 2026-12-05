@@ -12,7 +12,7 @@ export default function AiReportsListSkeleton() {
         <Skeleton className="h-5 w-80 max-w-full rounded-md bg-zinc-100" />
       </div>
 
-      {/* Grid of AI Report Cards */}
+      {/* Grid of Weekly Report Cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-2">
         {Array.from({ length: 6 }).map((_, i) => (
           <Card

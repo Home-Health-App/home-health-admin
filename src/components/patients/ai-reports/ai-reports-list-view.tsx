@@ -16,7 +16,7 @@ interface AiReportsListViewProps {
 
 export default function AiReportsListView({ patientId }: AiReportsListViewProps) {
 
-  // Fetch patient details and AI reports
+  // Fetch patient details and weekly reports
   const { data: patientResponse, isLoading: isPatientLoading } = useGetPatientById(patientId)
   const patient = patientResponse?.data
 
@@ -91,7 +91,7 @@ export default function AiReportsListView({ patientId }: AiReportsListViewProps)
     return (
       <div className="w-full py-20 flex flex-col items-center justify-center gap-3">
         <IconLoader2 className="size-8 text-primary-color animate-spin" />
-        <p className="text-sm font-dm-san-regular text-body-text/70">Loading AI Health Reports...</p>
+        <p className="text-sm font-dm-san-regular text-body-text/70">Loading Weekly Reports...</p>
       </div>
     )
   }
@@ -102,7 +102,7 @@ export default function AiReportsListView({ patientId }: AiReportsListViewProps)
       <div className="flex flex-col gap-2 sm:flex-row sm:justify-between sm:items-start">
         <div>
           <h1 className="text-4xl font-semibold tracking-tight font-dm-san-regular text-body-text">
-            AI Reports
+            Weekly Reports
           </h1>
           <div className="flex flex-wrap items-center gap-2 text-body-text font-dm-san-regular text-sm mt-1">
             <span>{patientName}</span>
@@ -129,7 +129,7 @@ export default function AiReportsListView({ patientId }: AiReportsListViewProps)
         <div className="flex flex-col items-center justify-center py-16 bg-white rounded-2xl border border-zinc-200/70 text-center space-y-2">
           <IconActivity className="size-12 text-zinc-300 mb-2" />
           <h3 className="font-dm-san-medium font-bold text-heading-text text-xl">
-            No AI Health Reports Found
+            No Weekly Reports Found
           </h3>
           <p className="text-zinc-500 font-sans text-sm max-w-sm leading-relaxed">
             There are currently no AI weekly health summaries generated for this patient.

@@ -163,7 +163,7 @@ export default function AiReportDetailsView({ patientId, reportId }: AiReportDet
     return (
       <div className="w-full py-24 flex flex-col items-center justify-center gap-3">
         <IconLoader2 className="size-8 text-primary-color animate-spin" />
-        <p className="text-sm font-dm-san-regular text-body-text/70">Loading AI Health Report...</p>
+        <p className="text-sm font-dm-san-regular text-body-text/70">Loading Weekly Report...</p>
       </div>
     )
   }
@@ -183,7 +183,7 @@ export default function AiReportDetailsView({ patientId, reportId }: AiReportDet
           className="inline-flex items-center gap-1.5 text-xs font-semibold font-dm-san-regular text-primary-color bg-primary-light px-4 py-2 rounded-lg hover:bg-primary-light/80 transition-colors"
         >
           <IconChevronLeft className="size-4" />
-          Back to AI Reports
+          Back to Weekly Reports
         </Link>
       </div>
     )
@@ -217,13 +217,13 @@ export default function AiReportDetailsView({ patientId, reportId }: AiReportDet
           className="inline-flex items-center gap-1 text-xs font-semibold text-zinc-500 hover:text-heading-text mb-3 transition-colors"
         >
           <IconChevronLeft className="size-4" />
-          <span>Back to AI Reports</span>
+          <span>Back to Weekly Reports</span>
         </Link>
 
         <div className="flex flex-col gap-4 sm:flex-row sm:justify-between sm:items-start">
           <div>
             <h1 className="text-4xl font-semibold tracking-tight font-dm-san-regular text-body-text">
-              AI Health Report
+              Weekly Report
             </h1>
             <div className="flex flex-wrap items-center gap-2 text-body-text font-dm-san-regular text-sm mt-1">
               <span className="font-semibold">{patientName}</span>

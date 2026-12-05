@@ -74,7 +74,7 @@ export const useDownloadAiReport = () => {
       link.click()
       document.body.removeChild(link)
       window.URL.revokeObjectURL(url)
-      toast.success("AI Health Report downloaded successfully!")
+      toast.success("Weekly Report downloaded successfully!")
     },
     onError: (err: any) => {
       const msg = err?.response?.data?.message || "Failed to download report PDF."

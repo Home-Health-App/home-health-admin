@@ -57,7 +57,7 @@ export const NOTIFICATION_CATEGORIES: { value: NotificationCategory; label: stri
   { value: "Activities", label: "Activities" },
   { value: "Incident_Reports", label: "Incident Reports" },
   { value: "Care_giver", label: "Caregiver" },
-  { value: "AI_Report", label: "AI Report" },
+  { value: "AI_Report", label: "Weekly Report" },
   { value: "Others", label: "Others" },
 ]
 
@@ -67,7 +67,7 @@ export const NOTIFICATION_CATEGORY_LABELS: Record<string, string> = {
   INCIDENTS: "Incidents",
   CAREGIVER: "Caregiver",
   FAMILY: "Family",
-  AI_REPORTS: "AI Reports",
+  AI_REPORTS: "Weekly Reports",
   GENERAL: "General",
   Vitals: "Vitals",
   Medication: "Medication",
@@ -76,6 +76,6 @@ export const NOTIFICATION_CATEGORY_LABELS: Record<string, string> = {
   Activities: "Activities",
   Incident_Reports: "Incident Reports",
   Care_giver: "Caregiver",
-  AI_Report: "AI Report",
+  AI_Report: "Weekly Report",
   Others: "Others",
 }
