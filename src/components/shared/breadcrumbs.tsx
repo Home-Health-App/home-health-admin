@@ -42,7 +42,7 @@ export function Breadcrumbs() {
       "audit-logs": "Audit Logs",
       settings: "Settings",
       family: "Family Members",
-      "ai-report": "AI Reports",
+      "ai-report": "Weekly Reports",
       "daily-logs": "Daily Logs",
       messages: "Messages",
       notifications: "Notifications",
@@ -79,7 +79,7 @@ export function Breadcrumbs() {
         } else if (prevSegment === "users") {
           name = "User Details"
         } else if (prevSegment === "ai-report") {
-          name = "AI Health Report"
+          name = "Weekly Report"
         } else if (prevSegment === "caregivers") {
           name = "Caregiver Information"
         } else if (prevSegment === "billing" && segment !== "manage-plans" && segment !== "refunds") {
